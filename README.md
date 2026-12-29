@@ -54,7 +54,6 @@ sudo firewall-cmd --list-ports
 firewalld-case-study/
 ├── README.md
 ├── solution.pdf
-└── screenshots/
-    ├── ubuntu/
-    └── rhel/
+├── ubuntu/
+├── rhel/
 ```
